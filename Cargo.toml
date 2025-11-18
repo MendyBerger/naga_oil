@@ -17,7 +17,9 @@ prune = []
 allow_deprecated = []
 
 [dependencies]
-naga = { version = "0.19.0", features = ["wgsl-in", "wgsl-out", "clone"] }
+# naga = { version = "0.19.0", features = ["wgsl-in", "wgsl-out", "clone"] }
+# naga = { path = "../../wgpu/naga", features = ["wgsl-in", "wgsl-out", "clone"] }
+naga = { git = "https://github.com/wasi-gfx/wgpu.git", rev = "dc57d9c3e55720eedc7dc60471f22ccfa560b30e", features = ["wgsl-in", "wgsl-out", "clone"]}
 tracing = "0.1"
 regex = "1.8"
 regex-syntax = "0.8"
